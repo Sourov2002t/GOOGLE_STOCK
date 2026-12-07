@@ -1,7 +1,7 @@
 # Google Stock Analysis & Forecasting (2010–2023)
 ## Overview
 
-This project analyzes Google (GOOGL) stock data from 2010 to 2023 using SQL, Python, machine learning, and deep learning techniques.
+This project analyzes Google (GOOGLE) stock data from 2010 to 2023 using SQL, Python, machine learning, and deep learning techniques.
 The focus is on understanding long-term trends, market behavior, and short-term price forecasting rather than pure prediction.
 
 ## Dataset
